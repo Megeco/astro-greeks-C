@@ -1,0 +1,1489 @@
+{
+  "exposure": "Development examples; not independent validation",
+  "summary": [
+    {
+      "method": "path",
+      "checkpoints": 36,
+      "meanAbsoluteError": 7.111492573339703,
+      "directionCorrect": 17,
+      "top3MedianMeanAbsoluteError": 4.025566811214672,
+      "top3MedianDirectionCorrect": 21
+    },
+    {
+      "method": "astro",
+      "checkpoints": 36,
+      "meanAbsoluteError": 5.263645792861139,
+      "directionCorrect": 14,
+      "top3MedianMeanAbsoluteError": 5.168787784855215,
+      "top3MedianDirectionCorrect": 13
+    },
+    {
+      "method": "joint",
+      "checkpoints": 36,
+      "meanAbsoluteError": 5.650538700982028,
+      "directionCorrect": 18,
+      "top3MedianMeanAbsoluteError": 4.832364952315182,
+      "top3MedianDirectionCorrect": 15
+    }
+  ],
+  "observations": [
+    {
+      "date": "2017-06-05",
+      "method": "path",
+      "eligible": 103,
+      "matches": [
+        "1998-06-05",
+        "2013-06-13",
+        "2003-03-07"
+      ],
+      "status": "complete",
+      "targetAnchor": "2017-06-05",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.606712075327398,
+          "historical": -2.2496225465525987,
+          "top3Median": -2.2496225465525987,
+          "error": 1.6429104712252007,
+          "medianError": 1.6429104712252007,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -0.1813934739692713,
+          "historical": -8.077503774534478,
+          "top3Median": -0.3146199980336273,
+          "error": 7.896110300565207,
+          "medianError": 0.13322652406435598,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -1.691972175998191,
+          "historical": -6.960241570206338,
+          "top3Median": -3.8245993510962473,
+          "error": 5.268269394208147,
+          "medianError": 2.1326271750980563,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -0.638753087823396,
+          "historical": -9.355812783090089,
+          "top3Median": 1.415789991151306,
+          "error": 8.717059695266693,
+          "medianError": 2.054543078974702,
+          "direction": true,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2017-06-05",
+      "method": "astro",
+      "eligible": 103,
+      "matches": [
+        "1998-06-05",
+        "1998-09-15",
+        "1997-09-29"
+      ],
+      "status": "complete",
+      "targetAnchor": "2017-06-05",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.606712075327398,
+          "historical": -2.2496225465525987,
+          "top3Median": -2.2496225465525987,
+          "error": 1.6429104712252007,
+          "medianError": 1.6429104712252007,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -0.1813934739692713,
+          "historical": -8.077503774534478,
+          "top3Median": -1.3466550825369183,
+          "error": 7.896110300565207,
+          "medianError": 1.165261608567647,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -1.691972175998191,
+          "historical": -6.960241570206338,
+          "top3Median": -6.960241570206338,
+          "error": 5.268269394208147,
+          "medianError": 5.268269394208147,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -0.638753087823396,
+          "historical": -9.355812783090089,
+          "top3Median": -9.247393570807994,
+          "error": 8.717059695266693,
+          "medianError": 8.608640482984597,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2017-06-05",
+      "method": "joint",
+      "eligible": 103,
+      "matches": [
+        "1998-06-05",
+        "2006-01-09",
+        "2006-12-04"
+      ],
+      "status": "complete",
+      "targetAnchor": "2017-06-05",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.606712075327398,
+          "historical": -2.2496225465525987,
+          "top3Median": -2.783409504828016,
+          "error": 1.6429104712252007,
+          "medianError": 2.176697429500618,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -0.1813934739692713,
+          "historical": -8.077503774534478,
+          "top3Median": -1.805798550362414,
+          "error": 7.896110300565207,
+          "medianError": 1.6244050763931428,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -1.691972175998191,
+          "historical": -6.960241570206338,
+          "top3Median": -1.5121219695076182,
+          "error": 5.268269394208147,
+          "medianError": 0.1798502064905727,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -0.638753087823396,
+          "historical": -9.355812783090089,
+          "top3Median": 0.5761059735066354,
+          "error": 8.717059695266693,
+          "medianError": 1.2148590613300314,
+          "direction": true,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2022-05-30",
+      "method": "path",
+      "eligible": 65,
+      "matches": [
+        "1998-11-21",
+        "2020-03-23",
+        "2019-09-06"
+      ],
+      "status": "complete",
+      "targetAnchor": "2022-05-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5512742026480444,
+          "historical": -5.429204571961743,
+          "top3Median": 0.5234693318229011,
+          "error": 4.877930369313699,
+          "medianError": 1.0747435344709455,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -5.323682283601627,
+          "historical": -3.3881502216001835,
+          "top3Median": 5.974676143319146,
+          "error": 1.9355320620014438,
+          "medianError": 11.298358426920775,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -7.869986915865423,
+          "historical": 1.469559132260323,
+          "top3Median": 4.825875646343025,
+          "error": 9.339546048125747,
+          "medianError": 12.695862562208449,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -4.977672944650524,
+          "historical": -2.58922323303008,
+          "top3Median": 3.3536752480312737,
+          "error": 2.388449711620444,
+          "medianError": 8.331348192681798,
+          "direction": true,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2022-05-30",
+      "method": "astro",
+      "eligible": 65,
+      "matches": [
+        "2004-11-09",
+        "2005-01-25",
+        "1999-08-17"
+      ],
+      "status": "complete",
+      "targetAnchor": "2022-05-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5512742026480444,
+          "historical": 1.608607935440487,
+          "top3Median": 4.532395856959259,
+          "error": 2.1598821380885314,
+          "medianError": 5.083670059607304,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -5.323682283601627,
+          "historical": 2.4371217215870766,
+          "top3Median": 6.7513419520677465,
+          "error": 7.760804005188704,
+          "medianError": 12.075024235669375,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -7.869986915865423,
+          "historical": 7.545393409549428,
+          "top3Median": 7.089059709604806,
+          "error": 15.415380325414851,
+          "medianError": 14.95904662547023,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -4.977672944650524,
+          "historical": 7.058507061197039,
+          "top3Median": 6.483422625980273,
+          "error": 12.036180005847562,
+          "medianError": 11.461095570630796,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2022-05-30",
+      "method": "joint",
+      "eligible": 65,
+      "matches": [
+        "2005-01-25",
+        "2004-11-09",
+        "2005-12-30"
+      ],
+      "status": "complete",
+      "targetAnchor": "2022-05-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5512742026480444,
+          "historical": 6.232367937469263,
+          "top3Median": 2.730429571133941,
+          "error": 6.7836421401173075,
+          "medianError": 3.2817037737819854,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -5.323682283601627,
+          "historical": 7.151176333566278,
+          "top3Median": 2.4371217215870766,
+          "error": 12.474858617167905,
+          "medianError": 7.760804005188704,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -7.869986915865423,
+          "historical": 7.089059709604806,
+          "top3Median": 7.089059709604806,
+          "error": 14.95904662547023,
+          "medianError": 14.95904662547023,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -4.977672944650524,
+          "historical": 6.483422625980273,
+          "top3Median": 6.483422625980273,
+          "error": 11.461095570630796,
+          "medianError": 11.461095570630796,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2023-10-28",
+      "method": "path",
+      "eligible": 65,
+      "matches": [
+        "2009-09-22",
+        "2002-06-27",
+        "1999-08-16"
+      ],
+      "status": "complete",
+      "targetAnchor": "2023-10-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.41503273095831,
+          "historical": 1.2698697263057168,
+          "top3Median": 2.0981355204806595,
+          "error": 0.14516300465259313,
+          "medianError": 0.6831027895223496,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 2.0095711277944073,
+          "historical": -0.35755547587744685,
+          "top3Median": 0.7677268609031396,
+          "error": 2.367126603671854,
+          "medianError": 1.2418442668912677,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 2.889623789894924,
+          "historical": 2.429186088203661,
+          "top3Median": 2.429186088203661,
+          "error": 0.4604377016912631,
+          "medianError": 0.4604377016912631,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 3.912041753522555,
+          "historical": -0.46113700649376144,
+          "top3Median": -0.46113700649376144,
+          "error": 4.373178760016316,
+          "medianError": 4.373178760016316,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2023-10-28",
+      "method": "astro",
+      "eligible": 65,
+      "matches": [
+        "2022-10-31",
+        "2004-10-25",
+        "2013-10-09"
+      ],
+      "status": "complete",
+      "targetAnchor": "2023-10-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.41503273095831,
+          "historical": 1.058171683636644,
+          "top3Median": 1.058171683636644,
+          "error": 0.356861047321666,
+          "medianError": 0.356861047321666,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 2.0095711277944073,
+          "historical": 2.1718612940118343,
+          "top3Median": 2.6117570683068525,
+          "error": 0.16229016621742698,
+          "medianError": 0.6021859405124452,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 2.889623789894924,
+          "historical": 1.2880159003342273,
+          "top3Median": 4.855637583334027,
+          "error": 1.6016078895606967,
+          "medianError": 1.966013793439103,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 3.912041753522555,
+          "historical": 3.363553591454682,
+          "top3Median": 3.363553591454682,
+          "error": 0.5484881620678728,
+          "medianError": 0.5484881620678728,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2023-10-28",
+      "method": "joint",
+      "eligible": 65,
+      "matches": [
+        "2002-01-03",
+        "1999-08-16",
+        "2012-11-20"
+      ],
+      "status": "complete",
+      "targetAnchor": "2023-10-30",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.41503273095831,
+          "historical": 2.42014455584052,
+          "top3Median": 2.798144143012271,
+          "error": 1.00511182488221,
+          "medianError": 1.3831114120539612,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 2.0095711277944073,
+          "historical": 3.4460247143856426,
+          "top3Median": 5.904102090082652,
+          "error": 1.4364535865912353,
+          "medianError": 3.894530962288245,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 2.889623789894924,
+          "historical": 1.2170669153648728,
+          "top3Median": 5.67974800549218,
+          "error": 1.6725568745300512,
+          "medianError": 2.790124215597256,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 3.912041753522555,
+          "historical": 0.2937747726742934,
+          "top3Median": 4.630124436979921,
+          "error": 3.6182669808482615,
+          "medianError": 0.7180826834573661,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2024-04-24",
+      "method": "path",
+      "eligible": 87,
+      "matches": [
+        "2023-12-21",
+        "1997-10-23",
+        "2002-01-25"
+      ],
+      "status": "complete",
+      "targetAnchor": "2024-04-24",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.0972038710138188,
+          "historical": 2.2411144645625436,
+          "top3Median": 0.14350523099715407,
+          "error": 1.1439105935487248,
+          "medianError": 0.9536986400166647,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -1.985947934149923,
+          "historical": 2.144196320403857,
+          "top3Median": 2.144196320403857,
+          "error": 4.13014425455378,
+          "medianError": 4.13014425455378,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": 0.006472520801326098,
+          "historical": 3.0086967567707346,
+          "top3Median": 3.0086967567707346,
+          "error": 3.0022242359694085,
+          "medianError": 3.0022242359694085,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 2.523167160661366,
+          "historical": 1.7282951580918526,
+          "top3Median": 1.7282951580918526,
+          "error": 0.7948720025695133,
+          "medianError": 0.7948720025695133,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2024-04-24",
+      "method": "astro",
+      "eligible": 87,
+      "matches": [
+        "2011-01-10",
+        "2002-11-01",
+        "2010-10-22"
+      ],
+      "status": "complete",
+      "targetAnchor": "2024-04-24",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.0972038710138188,
+          "historical": -1.8758079769558567,
+          "top3Median": -0.7970590417157863,
+          "error": 2.9730118479696754,
+          "medianError": 1.8942629127296051,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -1.985947934149923,
+          "historical": -0.34010949443418204,
+          "top3Median": 4.06195135219789,
+          "error": 1.645838439715741,
+          "medianError": 6.047899286347813,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": 0.006472520801326098,
+          "historical": -5.997900344447638,
+          "top3Median": 0.09231707618631013,
+          "error": 6.004372865248964,
+          "medianError": 0.08584455538498403,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 2.523167160661366,
+          "historical": -7.81384210937297,
+          "top3Median": -0.9239950214719683,
+          "error": 10.337009270034336,
+          "medianError": 3.4471621821333343,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2024-04-24",
+      "method": "joint",
+      "eligible": 87,
+      "matches": [
+        "2011-01-10",
+        "2008-10-31",
+        "2015-10-15"
+      ],
+      "status": "complete",
+      "targetAnchor": "2024-04-24",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 1.0972038710138188,
+          "historical": -1.8758079769558567,
+          "top3Median": 1.4175683110214665,
+          "error": 2.9730118479696754,
+          "medianError": 0.32036444000764774,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -1.985947934149923,
+          "historical": -0.34010949443418204,
+          "top3Median": -1.3900605171465186,
+          "error": 1.645838439715741,
+          "medianError": 0.5958874170034045,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 0.006472520801326098,
+          "historical": -5.997900344447638,
+          "top3Median": -5.997900344447638,
+          "error": 6.004372865248964,
+          "medianError": 6.004372865248964,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": 2.523167160661366,
+          "historical": -7.81384210937297,
+          "top3Median": -7.81384210937297,
+          "error": 10.337009270034336,
+          "medianError": 10.337009270034336,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2015-02-28",
+      "method": "path",
+      "eligible": 65,
+      "matches": [
+        "2005-11-24",
+        "2001-06-11",
+        "2011-11-15"
+      ],
+      "status": "complete",
+      "targetAnchor": "2015-02-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.6299982587889117,
+          "historical": 0.6546489563567404,
+          "top3Median": -4.668022279197237,
+          "error": 2.284647215145652,
+          "medianError": 3.038024020408325,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": -3.0184736880536134,
+          "historical": 2.201138519924095,
+          "top3Median": -5.196803788102978,
+          "error": 5.2196122079777085,
+          "medianError": 2.1783301000493642,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -3.942438931233405,
+          "historical": 6.434535104364336,
+          "top3Median": -0.11640524810100361,
+          "error": 10.37697403559774,
+          "medianError": 3.8260336831324016,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -4.600729061936571,
+          "historical": 7.130929791271345,
+          "top3Median": -6.022491861497481,
+          "error": 11.731658853207916,
+          "medianError": 1.4217627995609101,
+          "direction": false,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2015-02-28",
+      "method": "astro",
+      "eligible": 65,
+      "matches": [
+        "1998-09-11",
+        "1997-08-29",
+        "2000-09-15"
+      ],
+      "status": "complete",
+      "targetAnchor": "2015-02-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.6299982587889117,
+          "historical": 0.2167389129709818,
+          "top3Median": 0.2167389129709818,
+          "error": 1.8467371717598935,
+          "medianError": 1.8467371717598935,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -3.0184736880536134,
+          "historical": 3.9179726575525153,
+          "top3Median": 3.425339366515834,
+          "error": 6.936446345606129,
+          "medianError": 6.443813054569447,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -3.942438931233405,
+          "historical": -5.996443258864071,
+          "top3Median": -5.996443258864071,
+          "error": 2.0540043276306656,
+          "medianError": 2.0540043276306656,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -4.600729061936571,
+          "historical": -9.219739913304437,
+          "top3Median": -9.219739913304437,
+          "error": 4.619010851367866,
+          "medianError": 4.619010851367866,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2015-02-28",
+      "method": "joint",
+      "eligible": 65,
+      "matches": [
+        "2005-11-24",
+        "1998-09-11",
+        "2000-09-15"
+      ],
+      "status": "complete",
+      "targetAnchor": "2015-02-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.6299982587889117,
+          "historical": 0.6546489563567404,
+          "top3Median": 0.2167389129709818,
+          "error": 2.284647215145652,
+          "medianError": 1.8467371717598935,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -3.0184736880536134,
+          "historical": 2.201138519924095,
+          "top3Median": 2.201138519924095,
+          "error": 5.2196122079777085,
+          "medianError": 5.2196122079777085,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -3.942438931233405,
+          "historical": 6.434535104364336,
+          "top3Median": -5.996443258864071,
+          "error": 10.37697403559774,
+          "medianError": 2.0540043276306656,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": -4.600729061936571,
+          "historical": 7.130929791271345,
+          "top3Median": -9.219739913304437,
+          "error": 11.731658853207916,
+          "medianError": 4.619010851367866,
+          "direction": false,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2020-09-25",
+      "method": "path",
+      "eligible": 86,
+      "matches": [
+        "2014-01-24",
+        "1999-11-17",
+        "2005-10-21"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-09-25",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 4.1003597203683295,
+          "historical": -2.8284198348426215,
+          "top3Median": -2.8284198348426215,
+          "error": 6.9287795552109515,
+          "medianError": 6.9287795552109515,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 7.969955430872622,
+          "historical": -3.248095105118287,
+          "top3Median": 2.0010230179028143,
+          "error": 11.218050535990908,
+          "medianError": 5.968932412969807,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 7.44598538494603,
+          "historical": -3.4850600390952224,
+          "top3Median": 5.687979539641952,
+          "error": 10.931045424041253,
+          "medianError": 1.758005845304078,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 6.4930657677428005,
+          "historical": -1.7760402122312224,
+          "top3Median": 4.98798299131078,
+          "error": 8.269105979974023,
+          "medianError": 1.5050827764320207,
+          "direction": false,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2020-09-25",
+      "method": "astro",
+      "eligible": 86,
+      "matches": [
+        "2002-09-16",
+        "2020-01-16",
+        "2020-02-27"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-09-25",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 4.1003597203683295,
+          "historical": -1.5673345168653374,
+          "top3Median": -1.5673345168653374,
+          "error": 5.6676942372336665,
+          "medianError": 5.6676942372336665,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 7.969955430872622,
+          "historical": -2.2926705554146665,
+          "top3Median": -2.5875116344947657,
+          "error": 10.262625986287288,
+          "medianError": 10.557467065367387,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": 7.44598538494603,
+          "historical": -2.5310677149378735,
+          "top3Median": -2.5310677149378735,
+          "error": 9.977053099883904,
+          "medianError": 9.977053099883904,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": 6.4930657677428005,
+          "historical": -1.2325640375348668,
+          "top3Median": -1.2488365505240573,
+          "error": 7.725629805277667,
+          "medianError": 7.741902318266858,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2020-09-25",
+      "method": "joint",
+      "eligible": 86,
+      "matches": [
+        "2005-10-21",
+        "2014-01-24",
+        "2019-04-15"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-09-25",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 4.1003597203683295,
+          "historical": -5.22557544757033,
+          "top3Median": -2.8284198348426215,
+          "error": 9.32593516793866,
+          "medianError": 6.9287795552109515,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 7.969955430872622,
+          "historical": 2.0010230179028143,
+          "top3Median": 0.18733399769894632,
+          "error": 5.968932412969807,
+          "medianError": 7.782621433173675,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 7.44598538494603,
+          "historical": 5.687979539641952,
+          "top3Median": -3.4850600390952224,
+          "error": 1.758005845304078,
+          "medianError": 10.931045424041253,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": 6.4930657677428005,
+          "historical": 6.745780051150896,
+          "top3Median": -1.7760402122312224,
+          "error": 0.2527142834080953,
+          "medianError": 8.269105979974023,
+          "direction": true,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2020-01-01",
+      "method": "path",
+      "eligible": 38,
+      "matches": [
+        "2007-08-22",
+        "2004-10-25",
+        "1998-09-03"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-01-01",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.289965113892877,
+          "historical": 4.963702250099344,
+          "top3Median": 4.963702250099344,
+          "error": 6.253667363992221,
+          "medianError": 6.253667363992221,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 1.3199261235378623,
+          "historical": 7.7700058991368115,
+          "top3Median": 7.519640852974185,
+          "error": 6.450079775598949,
+          "medianError": 6.199714729436323,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -0.6205622819618339,
+          "historical": 8.275646196260688,
+          "top3Median": 8.275646196260688,
+          "error": 8.896208478222523,
+          "medianError": 8.896208478222523,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -0.4350502770367304,
+          "historical": 13.946040956864092,
+          "top3Median": 7.702375871389955,
+          "error": 14.381091233900822,
+          "medianError": 8.137426148426686,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2020-01-01",
+      "method": "astro",
+      "eligible": 38,
+      "matches": [
+        "2001-01-05",
+        "2001-12-21",
+        "2015-03-30"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-01-01",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.289965113892877,
+          "historical": -3.0514221133923547,
+          "top3Median": 0.7803206927725181,
+          "error": 1.7614569994994778,
+          "medianError": 2.070285806665395,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 1.3199261235378623,
+          "historical": 0.13938594838951435,
+          "top3Median": 2.5246399679710096,
+          "error": 1.180540175148348,
+          "medianError": 1.2047138444331473,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -0.6205622819618339,
+          "historical": 1.1150875871162036,
+          "top3Median": 1.1150875871162036,
+          "error": 1.7356498690780375,
+          "medianError": 1.7356498690780375,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -0.4350502770367304,
+          "historical": 4.170276888302871,
+          "top3Median": 3.854022933815493,
+          "error": 4.605327165339601,
+          "medianError": 4.289073210852223,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2020-01-01",
+      "method": "joint",
+      "eligible": 38,
+      "matches": [
+        "2007-08-22",
+        "2015-03-30",
+        "2004-10-25"
+      ],
+      "status": "complete",
+      "targetAnchor": "2020-01-01",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -1.289965113892877,
+          "historical": 4.963702250099344,
+          "top3Median": 2.6153103399550126,
+          "error": 6.253667363992221,
+          "medianError": 3.9052754538478895,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": 1.3199261235378623,
+          "historical": 7.7700058991368115,
+          "top3Median": 6.0065443164034615,
+          "error": 6.450079775598949,
+          "medianError": 4.686618192865599,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": -0.6205622819618339,
+          "historical": 8.275646196260688,
+          "top3Median": 6.928439322805513,
+          "error": 8.896208478222523,
+          "medianError": 7.549001604767347,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -0.4350502770367304,
+          "historical": 13.946040956864092,
+          "top3Median": 7.702375871389955,
+          "error": 14.381091233900822,
+          "medianError": 8.137426148426686,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2014-11-28",
+      "method": "path",
+      "eligible": 74,
+      "matches": [
+        "2009-03-20",
+        "2010-03-02",
+        "2006-11-20"
+      ],
+      "status": "complete",
+      "targetAnchor": "2014-11-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5816085931359738,
+          "historical": 10.744375768155168,
+          "top3Median": 2.9239007818679275,
+          "error": 11.325984361291141,
+          "medianError": 3.5055093750039013,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -4.240095479288564,
+          "historical": 16.015033576174265,
+          "top3Median": 3.756337279410804,
+          "error": 20.255129055462827,
+          "medianError": 7.996432758699368,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -4.2272872820423135,
+          "historical": 20.037049571614318,
+          "top3Median": 4.151883595774364,
+          "error": 24.26433685365663,
+          "medianError": 8.379170877816676,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -3.981602771228143,
+          "historical": 21.967902246130254,
+          "top3Median": 4.62627067968906,
+          "error": 25.949505017358398,
+          "medianError": 8.607873450917204,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2014-11-28",
+      "method": "astro",
+      "eligible": 74,
+      "matches": [
+        "2013-12-02",
+        "1997-06-10",
+        "2005-01-11"
+      ],
+      "status": "complete",
+      "targetAnchor": "2014-11-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5816085931359738,
+          "historical": 2.3488826523637485,
+          "top3Median": 2.3488826523637485,
+          "error": 2.9304912454997223,
+          "medianError": 2.9304912454997223,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -4.240095479288564,
+          "historical": -1.0156243717683866,
+          "top3Median": 0.1511231781972766,
+          "error": 3.224471107520177,
+          "medianError": 4.39121865748584,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -4.2272872820423135,
+          "historical": 1.0719139252313825,
+          "top3Median": 6.526472170282527,
+          "error": 5.299201207273696,
+          "medianError": 10.75375945232484,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -3.981602771228143,
+          "historical": 1.3855271516681755,
+          "top3Median": 5.7016982146973705,
+          "error": 5.367129922896319,
+          "medianError": 9.683300985925513,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2014-11-28",
+      "method": "joint",
+      "eligible": 74,
+      "matches": [
+        "2013-12-02",
+        "1999-09-27",
+        "2009-03-20"
+      ],
+      "status": "complete",
+      "targetAnchor": "2014-11-28",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": -0.5816085931359738,
+          "historical": 2.3488826523637485,
+          "top3Median": 2.3488826523637485,
+          "error": 2.9304912454997223,
+          "medianError": 2.9304912454997223,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 10,
+          "actual": -4.240095479288564,
+          "historical": -1.0156243717683866,
+          "top3Median": 6.801007556675054,
+          "error": 3.224471107520177,
+          "medianError": 11.041103035963618,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": -4.2272872820423135,
+          "historical": 1.0719139252313825,
+          "top3Median": 3.925872616048931,
+          "error": 5.299201207273696,
+          "medianError": 8.153159898091245,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": -3.981602771228143,
+          "historical": 1.3855271516681755,
+          "top3Median": 2.6412378553436477,
+          "error": 5.367129922896319,
+          "medianError": 6.622840626571791,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2026-06-28",
+      "method": "path",
+      "eligible": 70,
+      "matches": [
+        "2007-04-19",
+        "2016-12-05",
+        "2024-06-26"
+      ],
+      "status": "complete",
+      "targetAnchor": "2026-06-29",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 2.021610899410131,
+          "historical": 4.5076482433429765,
+          "top3Median": 1.74998324172142,
+          "error": 2.4860373439328454,
+          "medianError": 0.2716276576887111,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 1.1056010857649845,
+          "historical": 2.839168011206583,
+          "top3Median": 1.9089774098404622,
+          "error": 1.7335669254415986,
+          "medianError": 0.8033763240754777,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 15,
+          "actual": 1.2204416140314311,
+          "historical": 3.418258226708204,
+          "top3Median": 3.418258226708204,
+          "error": 2.197816612676773,
+          "medianError": 2.197816612676773,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 0.20754815472150412,
+          "historical": 6.585118757269881,
+          "top3Median": 2.251055771551136,
+          "error": 6.377570602548377,
+          "medianError": 2.043507616829632,
+          "direction": true,
+          "medianDirection": true
+        }
+      ]
+    },
+    {
+      "date": "2026-06-28",
+      "method": "astro",
+      "eligible": 70,
+      "matches": [
+        "2008-06-20",
+        "2013-01-22",
+        "2000-09-07"
+      ],
+      "status": "complete",
+      "targetAnchor": "2026-06-29",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 2.021610899410131,
+          "historical": -4.851008039010485,
+          "top3Median": 0.02314623460362153,
+          "error": 6.872618938420616,
+          "medianError": 1.9984646648065096,
+          "direction": false,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 1.1056010857649845,
+          "historical": -7.626134259525486,
+          "top3Median": -7.626134259525486,
+          "error": 8.73173534529047,
+          "medianError": 8.73173534529047,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": 1.2204416140314311,
+          "historical": -6.8670860599648105,
+          "top3Median": -6.8670860599648105,
+          "error": 8.087527673996242,
+          "medianError": 8.087527673996242,
+          "direction": false,
+          "medianDirection": false
+        },
+        {
+          "sessions": 20,
+          "actual": 0.20754815472150412,
+          "historical": -5.872272889328478,
+          "top3Median": -5.872272889328478,
+          "error": 6.079821044049982,
+          "medianError": 6.079821044049982,
+          "direction": false,
+          "medianDirection": false
+        }
+      ]
+    },
+    {
+      "date": "2026-06-28",
+      "method": "joint",
+      "eligible": 70,
+      "matches": [
+        "2024-06-26",
+        "2008-06-20",
+        "2011-02-14"
+      ],
+      "status": "complete",
+      "targetAnchor": "2026-06-29",
+      "checkpoints": [
+        {
+          "sessions": 5,
+          "actual": 2.021610899410131,
+          "historical": 1.74998324172142,
+          "top3Median": 1.1473607038123168,
+          "error": 0.2716276576887111,
+          "medianError": 0.8742501955978144,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 10,
+          "actual": 1.1056010857649845,
+          "historical": 1.9089774098404622,
+          "top3Median": -2.2498167155425186,
+          "error": 0.8033763240754777,
+          "medianError": 3.355417801307503,
+          "direction": true,
+          "medianDirection": false
+        },
+        {
+          "sessions": 15,
+          "actual": 1.2204416140314311,
+          "historical": 3.9048883898645803,
+          "top3Median": 1.1876832844574858,
+          "error": 2.684446775833149,
+          "medianError": 0.03275832957394531,
+          "direction": true,
+          "medianDirection": true
+        },
+        {
+          "sessions": 20,
+          "actual": 0.20754815472150412,
+          "historical": 2.251055771551136,
+          "top3Median": -0.1163856304985389,
+          "error": 2.043507616829632,
+          "medianError": 0.323933785220043,
+          "direction": true,
+          "medianDirection": false
+        }
+      ]
+    }
+  ]
+}
