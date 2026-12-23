@@ -1,0 +1,38 @@
+name: Archive daily Nifty and astro signatures
+on:
+  schedule:
+    - cron: '47 1 * * *' # 07:17 IST; stores completed dates through yesterday.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/update-daily-archive.ts', 'lib/astro-signature.ts', 'lib/signature-generator.ts', 'lib/astro-engine/**', 'lib/range-forecast.ts', 'lib/forecast-ledger.ts', 'lib/india-vix.ts', '.github/workflows/daily-nifty.yml']
+permissions:
+  contents: write
+concurrency:
+  group: daily-nifty-archive
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: node --experimental-strip-types scripts/update-daily-archive.ts
+      - name: Persist verified archive
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/macro-history.json data/astro-signatures.json data/nifty-sync.json data/india-vix.json data/forecast-ledger.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update published Nifty closes and astro archive'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
